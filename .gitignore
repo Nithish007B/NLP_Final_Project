@@ -1,0 +1,19 @@
+# Raw dataset (NOT tracked)
+data/raw/
+
+# Processed dataset (NOT tracked)
+data/processed/
+
+# Large files
+*.npy
+*.jsonl
+*.pt
+*.bin
+*.zip
+
+# Cache & temp files
+__pycache__/
+.ipynb_checkpoints/
+
+# Model output
+models/
